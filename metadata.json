@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio Prompt Builder",
+  "description": "Ứng dụng chuyên viết và tối ưu hóa câu lệnh hệ thống (System Instructions) cho Google AI Studio thông qua quá trình khai thác thông tin chi tiết và gợi ý cấu trúc tối ưu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
